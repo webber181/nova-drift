@@ -1,0 +1,19 @@
+// NOVA DRIFT tuning: every number that shapes a run lives here.
+export const STEP = 1 / 60;
+export const TAU = Math.PI * 2;
+export const SECTOR_R = 5200;
+export const SHIP = { thrust: 250, reverse: 160, boostMul: 2.2, turn: 3.4, drag: 0.09, maxSpeed: 470, boostSpeed: 880, radius: 16, emergency: 0.22 };
+export const FUEL = { max: 100, burn: 1.45, boostBurn: 3.4, refine: 24, low: 25 };
+export const BOOST = { max: 100, drain: 34, regen: 12 };
+export const SCAN = { range: 260, time: 2.4 };
+export const DOCK = { range: 170, speed: 160, refuel: 40, repair: 30 };
+export const NEED = { ore: 8, gas: 4, relic: 2 };
+export const VALUE = { ore: 40, gas: 60, relic: 300, rescue: 600 };
+export const FLARE = { first: 45, every: 58, warn: 7, speed: 1400, min: 6, max: 28 };
+export const STAR_HEAT = 640;
+export const STRANDED_SECONDS = 45;
+export const CHART_RANGE = 2100;
+export const COUNTDOWN = 3;
+export const BEST_KEY = 'nova-drift-best';
+export const SEED_KEY = 'nova-drift-seed';
+export const STATION_NAME = 'Driftwatch Station';
